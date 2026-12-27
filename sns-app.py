@@ -133,18 +133,6 @@ def display_all_plots():
     display_plot("KDE Plot: Total Bill by Sex", kde_plot)
 
 # -- Display all plots --
-# display_plot("Scatter Plot: Total Bill vs Tip", scatter_plot)
-# display_plot("Line Plot: Total Bill vs Size", line_plot)
-# display_plot("Bar Plot: Total Bill by Day", bar_plot)
-# display_plot("Box Plot: Tip by Day", box_plot)
-# display_plot("Violin Plot: Tip by Day", violin_plot)
-# display_plot("Count Plot: Day by Smoker", count_plot)
-# display_plot("Regression Plot: Total Bill vs Tip", regression_plot)
-# display_plot("Histogram Plot: Total Bill by Time", histogram_plot)
-# display_plot("Pair Plot: Tips Dataset", pair_plot)
-# display_plot("Cat Plot: Total Bill by Day and Sex", cat_plot)
-# display_plot("Strip Plot: Tip by Day and Sex", strip_plot)
-# display_plot("KDE Plot: Total Bill by Sex", kde_plot)
 func = globals()[selected_plot.split(":")[0].lower().replace(" ", "_")] # KDE Plot , func = kde_plot
 if func is display_all_plots:
     func() # display_all_plots()
